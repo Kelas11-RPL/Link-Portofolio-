@@ -1,0 +1,164 @@
+/* Reset margin dan padding default browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body: font, background, dan layout */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f8;
+    color: #333;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Judul besar */
+h1 {
+    text-align: center;
+    color: #850000;
+    margin-bottom: 10px;
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+/* Garis pembatas horizontal */
+hr {
+    border: 0;
+    height: 2px;
+    background: linear-gradient(to right, #850000, #ff0000);
+    margin: 20px 0 30px 0;
+}
+
+/* Subjudul (h2) */
+h2 {
+    color: #840000;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #850000;
+    padding-bottom: 6px;
+    font-size: 1.8rem;
+}
+
+/* Foto profil */
+img {
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 50%;
+    border: 4px solid #850000;
+    object-fit: cover;
+}
+
+/* Bagian About: setiap paragraf diberi spacing */
+p {
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+}
+
+/* Bold untuk label */
+p strong {
+    color: #850000;
+}
+
+/* Link info project */
+a {
+    color: #840000;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* List Pendidikan dan Organisasi */
+ul {
+    margin-left: 20px;
+    margin-bottom: 25px;
+}
+
+ul ul {
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+/* Tabel Skill dan Hobi */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 35px;
+}
+
+/* Header tabel */
+table th {
+    background-color: #840000;
+    color: white;
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 1.1rem;
+}
+
+/* Baris isi tabel */
+table td {
+    padding: 10px 15px;
+    border-bottom: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+/* Baris ganjil beri warna latar berbeda */
+table tr:nth-child(odd) {
+    background-color: #f9fbfc;
+}
+
+/* Tingkat kemampuan skill dengan warna sesuai level */
+table td:nth-child(3) {
+    font-weight: 700;
+}
+
+table td:nth-child(3)::before {
+    content: '';
+    display: inline-block;
+    height: 12px;
+    width: 60px;
+    margin-right: 8px;
+    vertical-align: middle;
+    border-radius: 6px;
+    background-color: #ccc;
+    position: relative;
+}
+
+table tr:nth-child(2) td:nth-child(3)::before { background: linear-gradient(90deg, #88b4e6 82%, #ccc 82%); } /* Microsoft Word 58% */
+table tr:nth-child(3) td:nth-child(3)::before { background: linear-gradient(90deg, #88b4e6 80%, #ccc 80%); } /* HTML Dasar 50% */
+table tr:nth-child(4) td:nth-child(3)::before { background: linear-gradient(90deg, #88b4e6 70%, #ccc 70%); } /* Public Speaking 48% */
+table tr:nth-child(5) td:nth-child(3)::before { background: linear-gradient(90deg, #1e7e34 68%, #ccc 68%); } /* Graphic Designer 78% */
+
+
+/* Responsif untuk perangkat kecil */
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px 15px;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    table th, table td {
+        padding: 8px 10px;
+        font-size: 0.9rem;
+    }
+
+    img {
+        width: 150px;
+        height: 150px;
+    }
+}
